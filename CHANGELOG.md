@@ -1,3 +1,10 @@
+## 2026.11.30.0218 — Studio 0.8.32 upstream main
+
+- 固定上游 `EKKOLearnAI/hermes-studio` main `9cc5cca204ed60c2e216ccfe6ce23bfd4ed8b781`，源码版本为 `0.8.32`。
+- 三个 Studio 镜像服务同步固定 ACR 镜像摘要 `sha256:dc07a5839b2caf088ebddb7d04a1cffda84e7bb7e280ca88576d040d12229bb3`（linux/amd64）；镜像 tag 为 `v0.8.32-upstream-main-9cc5cca2-202611300000`。
+- 使用 Node.js 24.22.1、基础镜像摘要和 npmmirror 构建；Docker 内生产构建、依赖裁剪及 Sharp 运行时校验通过。
+- 按当前包装仓 main 的 LazyCat manifest、rootfs 持久化、MCP 和 Docker relay 配置生成 LPK。
+
 ## 2026.11.17.0813 — 修复管理员 override 场景的安装错误
 
 - 继续固定 Studio 0.8.25 main `2cbdf181c8d6f6818cebdc893479a88ff82a1cfa` 和既有镜像摘要，未变更上游源码。
